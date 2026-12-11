@@ -24,7 +24,7 @@ public class CommandLineTest {
     public void createOrgTest() throws EncryptedDocumentException, IOException {
 
       
-        FileInputStream propFis = new FileInputStream("C:\\Users\\Dell\\Downloads\\CJD-A1\\JavaPrograms\\TestScript2.txt");
+        FileInputStream propFis = new FileInputStream("C:\Users\\Dell\\OneDrive\\Desktop\\commondata.properties");
         Properties prop = new Properties();
         prop.load(propFis);
 
