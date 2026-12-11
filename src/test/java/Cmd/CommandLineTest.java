@@ -37,7 +37,7 @@ public class CommandLineTest {
 		  Random random=new Random();
 		  int randomInt=random.nextInt(1000);
    
-        FileInputStream excelFis = new FileInputStream("src\\test\\resources\\testScriptData.xlsx");
+        FileInputStream excelFis = new FileInputStream("C:\Users\\Dell\\OneDrive\\Desktop\\commondata.properties.xlsx");
         Workbook wb = WorkbookFactory.create(excelFis);
         Sheet orgSheet = wb.getSheet("org");
         String baseOrgName = orgSheet.getRow(1).getCell(2).toString().trim();
