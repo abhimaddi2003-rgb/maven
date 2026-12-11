@@ -29,22 +29,13 @@ public class CommandLineTest {
         prop.load(propFis);
 
         
-        String browser = System.getProperty("browser") != null 
-                ? System.getProperty("browser").trim() 
-                : prop.getProperty("Browser").trim();
-
-        String url = System.getProperty("url") != null 
-                ? System.getProperty("url").trim() 
-                : prop.getProperty("URL").trim();
-
-        String username = System.getProperty("username") != null 
-                ? System.getProperty("username").trim() 
-                : prop.getProperty("username").trim();
-
-        String password = System.getProperty("password") != null 
-                ? System.getProperty("password").trim() 
-                : prop.getProperty("password").trim();
-
+      String browser=pobj.getProperty("browser");
+		  String url=pobj.getProperty("url");
+		  String username=pobj.getProperty("username");
+		  String password=pobj.getProperty("password");
+		  
+		  Random random=new Random();
+		  int randomInt=random.nextInt(1000);
    
         FileInputStream excelFis = new FileInputStream("src\\test\\resources\\testScriptData.xlsx");
         Workbook wb = WorkbookFactory.create(excelFis);
